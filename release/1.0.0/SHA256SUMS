@@ -1,0 +1,13 @@
+d605167e2432f99631853ffaba6a271c25322b69d270fd9745764517d1a62e08  ../../bin/specflow
+8b45cd05038d5bc024d1cd72bb237e91ca8401887e814ac3f9dc499d9aae4f5c  ../../bin/specflow-commands.json
+b38d3c8ddd4d3be02465b508e29cb652f07aa2e2f073f95ff056c5e32bdbf076  ../../bin/specflow.cmd
+76ba04dd2df42e9006954d6facbe1fb905312bc1f3ad679162fc5f9b966ff0ef  ../../bin/SpecFlow.Method.ps1
+982e508a35e7ae1f4cc2e7d8dfded93fbac140442e24dbfa17fcfbb3a3e1a3f7  ../../bin/SpecFlow.Profile.ps1
+1e2f3f722caf68a45ea7acac20db48935ad8fe526a207df78e752681af53ac52  ../../bin/SpecFlow.Project.ps1
+9f58f33bfe81317c3970331aee583b81b688c2e952c6d593c4c7b3f22517a72b  ../../bin/specflow.ps1
+1a2fc935da70a37dc586708daa9b4d5672d310ff7c82256e8acdd6fbb9be93d2  ../../bin/SpecFlow.Recovery.ps1
+56ade0b1d2a300787f58ff9fcf36ada88c136edfabbed3abb4fe3b3e2f222d52  ../../bin/SpecFlow.Release.ps1
+cb20202fef3e3742c1c1af978ba19b73833b05f1eb9158322f50f6651f2651bc  instalacao-launcher.md
+d5a02998016bde18f94495f424dbd81f6d170cc8f8302b74a098018db24404e5  release-manifest.json
+627673b9d301c6cf235d3b1439656ede2c171b378b0c4d9c14c6a1638f7f4ae0  specflow-skill-1.0.0-codex.zip
+601bcca9016a0d867d542f8076e08b94beb0c8175f223723887413e670f8e4c5  specflow-skill-1.0.0-copilot.zip

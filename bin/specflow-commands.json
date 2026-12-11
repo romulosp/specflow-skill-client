@@ -1,0 +1,163 @@
+[
+  {
+    "name": "contexto",
+    "kind": "agent",
+    "skill": "specflow-contexto",
+    "aliases": [
+      "context"
+    ]
+  },
+  {
+    "name": "especificar",
+    "kind": "agent",
+    "skill": "specflow-especificar",
+    "aliases": []
+  },
+  {
+    "name": "esclarecer",
+    "kind": "agent",
+    "skill": "specflow-esclarecer",
+    "aliases": []
+  },
+  {
+    "name": "revisar-spec",
+    "kind": "agent",
+    "skill": "specflow-revisar-spec",
+    "aliases": []
+  },
+  {
+    "name": "planejar",
+    "kind": "agent",
+    "skill": "specflow-planejar",
+    "aliases": []
+  },
+  {
+    "name": "implementar",
+    "kind": "agent",
+    "skill": "specflow-implementar",
+    "aliases": []
+  },
+  {
+    "name": "revisar-implementacao",
+    "kind": "agent",
+    "skill": "specflow-revisar-implementacao",
+    "aliases": []
+  },
+  {
+    "name": "validar",
+    "kind": "agent",
+    "skill": "specflow-validar",
+    "aliases": []
+  },
+  {
+    "name": "aprovar",
+    "kind": "agent",
+    "skill": "specflow-aprovar",
+    "aliases": []
+  },
+  {
+    "name": "encerrar",
+    "kind": "agent",
+    "skill": "specflow-encerrar",
+    "aliases": []
+  },
+  {
+    "name": "teste-humano",
+    "kind": "agent",
+    "skill": "specflow-teste-humano",
+    "aliases": [
+      "speckflow-teste-humano"
+    ]
+  },
+  {
+    "name": "nova-change",
+    "kind": "local",
+    "aliases": [],
+    "positional": "objective"
+  },
+  {
+    "name": "check",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "target"
+    ]
+  },
+  {
+    "name": "evaluate",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "target"
+    ]
+  },
+  {
+    "name": "nova-revisao",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "objective",
+      "previous-sha256"
+    ]
+  },
+  {
+    "name": "materializar-change",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "request"
+    ]
+  },
+  {
+    "name": "memoria-registrar",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "request"
+    ]
+  },
+  {
+    "name": "publicar-transicao",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "request"
+    ]
+  },
+  {
+    "name": "regularizar-recibo",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "phase",
+      "authorization"
+    ]
+  },
+  {
+    "name": "recuperar-registro",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "request"
+    ],
+    "flags": [
+      "apply"
+    ]
+  },
+  {
+    "name": "arquivar-change",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "request"
+    ]
+  },
+  {
+    "name": "verificar-seguranca",
+    "kind": "local",
+    "aliases": [],
+    "required": [
+      "audit"
+    ]
+  }
+]

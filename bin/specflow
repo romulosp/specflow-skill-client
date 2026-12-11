@@ -1,0 +1,5 @@
+#!/bin/sh
+dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -W) || exit 1
+SPECFLOW_SHELL=bash
+export SPECFLOW_SHELL
+exec "$SYSTEMROOT/System32/WindowsPowerShell/v1.0/powershell.exe" -NoLogo -NoProfile -NonInteractive -File "$dir/specflow.ps1" "$@"
